@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rita Maia Lash Designer — cílios e sobrancelhas.">
+<title>Rita Maia | Lash Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf8f3;--paper:#fffdf9;--gold:#b79a50;--darkgold:#927638;--ink:#332d25;--muted:#81786d;--line:#e9e0d2;--shadow:0 18px 45px #45351d17}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.topline{height:5px;background:linear-gradient(90deg,#d8c58e,var(--gold),#e7d8aa)}
+header{position:sticky;top:0;z-index:20;background:#fbf8f3f2;backdrop-filter:blur(12px);border-bottom:1px solid #b79a5030}
+.nav{max-width:1120px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px}.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}.brand span{font:600 19px "Playfair Display",serif;white-space:nowrap}.brand small{display:block;color:var(--darkgold);font:600 9px "DM Sans",sans-serif;letter-spacing:3px}
+.links{display:flex;gap:25px;font-size:13px;color:#62594d}.links a:hover{color:var(--darkgold)}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--gold);color:white;padding:12px 21px;font-weight:700;font-size:13px;border:1px solid var(--gold);transition:.2s}.btn:hover{background:var(--darkgold);transform:translateY(-2px)}.outline{background:transparent;color:var(--darkgold)}.outline:hover{color:white}
+.hero{max-width:1120px;margin:auto;padding:62px 24px 70px;display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:55px}.eyebrow{color:var(--darkgold);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700}h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}h1{font-size:clamp(43px,6vw,72px);line-height:1.08;margin:17px 0 20px}h1 em{color:var(--darkgold)}.hero p.copy{max-width:490px;color:var(--muted);font-size:15px;margin-bottom:28px}.actions{display:flex;flex-wrap:wrap;gap:13px}.note{margin-top:24px;color:#938878;font-size:11px;letter-spacing:.5px}.hero-photo{position:relative;max-width:460px;justify-self:end;width:100%}.hero-photo:before{content:"";position:absolute;inset:17px -17px -17px 17px;border:1px solid #c9b77f;border-radius:48% 48% 8px 8px}.hero-photo img{position:relative;width:100%;height:440px;object-fit:cover;border-radius:48% 48% 8px 8px;box-shadow:var(--shadow)}
+.section{padding:76px 24px}.inner{max-width:1120px;margin:auto}.heading{text-align:center;max-width:620px;margin:0 auto 38px}.heading h2{font-size:clamp(34px,4vw,48px);margin:9px 0 10px}.heading p{color:var(--muted);font-size:14px}.services{background:var(--paper);border-block:1px solid var(--line)}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.service{background:white;border:1px solid var(--line);border-radius:8px;padding:24px 18px;text-align:center;transition:.25s}.service:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d2bf86}.spark{color:var(--gold);font-size:22px;margin-bottom:11px}.service h3{font-size:20px;min-height:52px;display:grid;place-items:center}.price{color:var(--darkgold);font-size:19px;font-weight:700;margin:9px 0 15px}.service a{font-size:11px;color:var(--darkgold);font-weight:700;text-transform:uppercase;letter-spacing:1px;border-bottom:1px solid #d8c58e;padding-bottom:3px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallery-item{overflow:hidden;border-radius:7px;aspect-ratio:4/5;background:#eee6d9}.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gallery-item:hover img{transform:scale(1.06)}
+.about{background:#f1ebdf;display:grid;grid-template-columns:.8fr 1fr;align-items:center;gap:55px}.mark{max-width:390px;margin:auto;border-radius:50%;overflow:hidden;box-shadow:var(--shadow);border:8px solid #ffffffa6}.mark img{width:100%;aspect-ratio:1;object-fit:cover}.about h2{font-size:clamp(34px,4vw,48px);margin:10px 0 16px}.about p{color:#71685c;font-size:14px;margin-bottom:14px;max-width:560px}
+.contact{background:var(--paper);border:1px solid var(--line);border-radius:10px;max-width:760px;margin:auto;padding:42px 25px;text-align:center;box-shadow:var(--shadow)}.contact h2{font-size:42px;margin:9px 0 12px}.contact p{color:var(--muted);margin-bottom:23px;font-size:14px}.contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+footer{padding:27px 20px;text-align:center;color:#8a8174;font-size:11px;border-top:1px solid var(--line)}footer strong{color:var(--darkgold);font-weight:600}.float{position:fixed;right:20px;bottom:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:#258b59;color:white;display:grid;place-items:center;font-size:25px;box-shadow:0 8px 24px #0002}
+@media(max-width:850px){.hero{gap:30px;padding-top:45px}.hero-photo img{height:360px}.service-grid,.gallery{grid-template-columns:repeat(2,1fr)}.about{gap:30px}}
+@media(max-width:620px){.nav{padding:10px 16px}.links{gap:12px;font-size:11px}.links a:nth-child(2){display:none}.nav>.btn{padding:9px 12px;font-size:11px}.brand img{width:42px;height:42px}.brand span{font-size:16px}.hero{grid-template-columns:1fr;padding:48px 22px 55px}.hero-photo{justify-self:center;max-width:360px}.hero-photo img{height:350px}.section{padding:58px 18px}.service-grid{gap:10px}.service{padding:19px 10px}.service h3{font-size:17px}.price{font-size:17px}.gallery{gap:9px}.about{grid-template-columns:1fr}.mark{max-width:260px}.about-text{text-align:center}.contact h2{font-size:34px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><nav class="nav">
+<a class="brand" href="#inicio"><img src="assets/1000020351.jpg" alt="Logo Rita Maia"><span>Rita Maia<small>LASH DESIGNER</small></span></a>
+<div class="links"><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#sobre">Sobre</a></div>
+<a class="btn" href="https://wa.me/5588992732454" target="_blank" rel="noopener">Agendar horário</a>
+</nav></header>
+<main>
+<section class="hero" id="inicio"><div>
+<span class="eyebrow">Realce sua beleza</span><h1>Seu olhar, sua<br><em>marca especial.</em></h1>
+<p class="copy">Realce a beleza do seu olhar com delicadeza, cuidado e um resultado pensado para valorizar você.</p>
+<div class="actions"><a class="btn" href="https://wa.me/5588992732454?text=Ol%C3%A1%2C%20Rita!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">Agendar pelo WhatsApp</a><a class="btn outline" href="#servicos">Ver serviços</a></div>
+<p class="note">CÍLIOS • SOBRANCELHAS • AUTOCUIDADO</p></div>
+<div class="hero-photo"><img src="assets/1000020341.jpg" alt="Trabalho de extensão de cílios"></div></section>
+<section class="section services" id="servicos"><div class="inner"><div class="heading"><span class="eyebrow">Um cuidado só seu</span><h2>Nossos serviços</h2><p>Escolha o estilo que combina com você e agende seu atendimento.</p></div>
+<div class="service-grid">
+<article class="service"><div class="spark">✧</div><h3>Volume Gringa</h3><div class="price">R$ 140,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Gringa">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Volume Egípcio</h3><div class="price">R$ 110,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Eg%C3%ADpcio">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Volume Brasileiro</h3><div class="price">R$ 120,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Brasileiro">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Fox Eyes</h3><div class="price">R$ 130,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Fox%20Eyes">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Volume Glamour</h3><div class="price">R$ 130,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Volume%20Glamour">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Cílios “Docinho”</h3><div class="price">R$ 120,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20C%C3%ADlios%20Docinho">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Brow Lamination</h3><div class="price">R$ 40,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Brow%20Lamination">Agendar</a></article>
+<article class="service"><div class="spark">✧</div><h3>Lash Lifting</h3><div class="price">R$ 50,00</div><a href="https://wa.me/5588992732454?text=Quero%20agendar%20Lash%20Lifting">Agendar</a></article>
+</div></div></section>
+<section class="section" id="galeria"><div class="inner"><div class="heading"><span class="eyebrow">Inspire-se</span><h2>Galeria de trabalhos</h2><p>Conheça alguns resultados e escolha seu estilo favorito.</p></div>
+<div class="gallery">
+<div class="gallery-item"><img src="assets/1000020341.jpg" alt="Trabalho de cílios 1" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020329.jpg" alt="Trabalho de cílios 2" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020308.jpg" alt="Trabalho de cílios 3" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020314.jpg" alt="Trabalho de cílios 4" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020305.jpg" alt="Trabalho de cílios 5" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020299.jpg" alt="Trabalho de cílios 6" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020310.jpg" alt="Trabalho de cílios 7" loading="lazy"></div>
+<div class="gallery-item"><img src="assets/1000020302.jpg" alt="Trabalho de cílios 8" loading="lazy"></div>
+</div></div></section>
+<section class="section about" id="sobre"><div class="mark"><img src="assets/1000020351.jpg" alt="Marca Rita Maia Lash Designer"></div><div class="about-text">
+<span class="eyebrow">Rita Maia Lash Designer</span><h2>Beleza nos detalhes.</h2>
+<p>Cada atendimento é uma oportunidade de valorizar sua beleza natural. Aqui, o cuidado está em cada detalhe, desde a escolha do estilo até o resultado final.</p>
+<p>Será um prazer receber você. Entre em contato para consultar disponibilidade e reservar seu horário.</p>
+<a class="btn" href="https://wa.me/5588992732454?text=Ol%C3%A1%2C%20Rita!%20Quero%20saber%20sobre%20os%20atendimentos.">Fale comigo</a>
+</div></section>
+<section class="section" id="contato"><div class="inner"><div class="contact"><span class="eyebrow">Vamos agendar?</span><h2>Seu próximo olhar começa aqui.</h2><p>Entre em contato pelo WhatsApp ou acompanhe os trabalhos no Instagram.</p><div class="contact-actions">
+<a class="btn" href="https://wa.me/5588992732454" target="_blank" rel="noopener">WhatsApp: (88) 99273-2454</a>
+<a class="btn outline" href="https://www.instagram.com/ritinhalash_/" target="_blank" rel="noopener">Instagram @ritinhalash_</a>
+</div></div></div></section>
+</main>
+<footer><p><strong>Rita Maia Lash Designer</strong> · Instagram @ritinhalash_</p><p>© 2026 — Todos os direitos reservados.</p></footer>
+<a class="float" href="https://wa.me/5588992732454" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">◉</a>
+</body></html>
